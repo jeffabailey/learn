@@ -20,13 +20,14 @@ public class ArrayManipulationTest {
     boolean result = arrayManipulation.containsNumberPairWithSum(emptyArray, k);
 
     // assert
-    assertEquals(result, false);
+    assertEquals(false, result);
   }
 
+  @Test
   public void containsPairWithSumWithOnePair() {
     // arrange
     int[] arrayWithPair = { 1, 2 };
-    int k = 1;
+    int k = 3;
 
     ArrayManipulation arrayManipulation = new ArrayManipulation();
 
@@ -34,7 +35,7 @@ public class ArrayManipulationTest {
     boolean result = arrayManipulation.containsNumberPairWithSum(arrayWithPair, k);
 
     // assert
-    assertEquals(result, true);
+    assertEquals(true, result);
   }
 
   // End: Given a list of numbers and a number k, return whether any two numbers from the list add up to k.  
